@@ -1,0 +1,26 @@
+{
+  "name": "Шаг в историю — образовательные маршруты",
+  "short_name": "Шаг в историю",
+  "description": "Пешеходные исторические маршруты с подготовкой к ЕГЭ и архивными материалами",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FAF8F3",
+  "theme_color": "#1D423A",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
